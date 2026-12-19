@@ -1,7 +1,7 @@
 import bcrypt
 from fastapi import HTTPException, status
 
-# Fake database for demonstration
+# Fake database for demonstration, password is the same as the username
 DB = {
     "user": {"username": "user", "password_hash": "$2a$12$8551NiE9AP1nmrFQNfUysercthmEED6aeLi/MU5zNmzflxhuXUKAq", "role": "user"},
     "admin": {"username": "admin", "password_hash": "$2a$12$TnXmbUGM8Z56EAGYTtjlK.EYP92kUbHd3OzYz2qhvvceilA/b/7kS", "role": "admin"},
